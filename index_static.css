@@ -1,0 +1,236 @@
+/* Global style reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Light gray background for page to distinguish mobile container */
+    color: #1A1A1A;
+    line-height: 1.4;
+}
+
+/* Mobile container */
+.mobile-container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    min-height: 100vh;
+}
+
+/* Top navigation bar */
+header {
+    background-color: #01256E;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container { /* New container */
+    display: flex;
+    align-items: center;
+}
+
+.logo-img { /* New logo style */
+    width: 30px; /* Control logo size */
+    height: auto;
+    margin-right: 10px; /* Spacing with text */
+}
+
+.logo-text { /* Modified logo text */
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFFFFF; /* Changed to white */
+}
+
+.welcome {
+    color: white;
+    font-size: 16px;
+}
+
+/* Main content area */
+main {
+    padding: 20px;
+}
+
+/* Semester selector */
+.semester-selector {
+    background: white;
+    border: 1px solid #CCCCCC;
+    padding: 12px;
+    margin-top: 20px; /* Add some top spacing */
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.semester-selector .arrow {
+    color: #1A1A1A;
+}
+
+/* Module title styles */
+section h2 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Carts module */
+.carts-module {
+    margin-bottom: 25px;
+}
+
+.carts-container {
+    border: 2px solid #01256E; /* Thicken border and change to blue */
+    padding: 15px; /* Add padding */
+    border-radius: 5px; /* Slight rounded corners */
+}
+
+.carts-item {
+    background-color: #01256E; /* Blue background */
+    color: white; /* White font */
+    padding: 12px;
+    margin-bottom: 15px; /* Increased spacing between items */
+    text-align: center; /* Center text */
+    font-weight: bold;
+    border-radius: 4px; /* Slight rounded corners */
+    display: flex; /* Use flex layout for arrows */
+    justify-content: center; /* Horizontal center */
+    align-items: center; /* Vertical center */
+    position: relative; /* Provide reference for arrow positioning */
+}
+
+/* Special handling for items with arrows */
+.carts-item.with-arrows {
+    background: none; /* Remove background color, handled by child elements */
+    padding: 0; /* Remove padding */
+    justify-content: stretch; /* Stretch child elements */
+    gap: 5px; /* Add gap between text and arrow parts */
+}
+
+.carts-item.with-arrows .text-part {
+    background-color: #01256E;
+    color: white;
+    padding: 12px;
+    flex: 1;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 4px; /* Changed to full border radius */
+}
+
+.carts-item.with-arrows .arrow-part {
+    background-color: white;
+    color: black;
+    padding: 12px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px; /* Changed to full border radius */
+    border: 1px solid black; /* Black border */
+    min-width: 35px; /* Reduce minimum width */
+    align-self: stretch; /* Stretch to parent height */
+}
+
+.carts-item.with-arrows .arrow-part span {
+    line-height: 0.6;
+    font-size: 12px; /* Make arrows smaller */
+}
+
+.carts-item:last-child {
+     margin-bottom: 0;
+}
+
+/* Enrolled Courses module */
+.enrolled-courses {
+    margin-bottom: 25px;
+}
+
+.enrolled-container {
+    border: 2px solid #01256E;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.course-list {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+.course-item {
+    border: 1px solid #01256E;
+    margin-bottom: 10px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.course-item:last-child {
+    margin-bottom: 0;
+}
+
+.course-name {
+    flex: 1;
+}
+
+.add-symbol {
+    color: #9D1D2C;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Checkbox styling for courses */
+.course-checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: #9D1D2C;
+    cursor: pointer;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.action-btn {
+    background-color: #F0F0F0;
+    color: #1A1A1A;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Suggestions module */
+.suggestions-module h2 {
+    margin-bottom: 10px;
+}
+
+.suggestion-btn {
+    background-color: #01256E;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    margin-bottom: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Cart link styling */
+a.cart-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    margin-bottom: 15px;
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penn Course Registration</title>
+    <link rel="stylesheet" href="index_static.css">
+</head>
+<body>
+    <div class="mobile-container">
+        <header>
+            <div class="logo-container">
+                <img src="logo.jpg" alt="Penn Logo" class="logo-img">
+                <div class="logo-text">Penn</div>
+            </div>
+            <div class="welcome">Welcome, Daniel</div>
+        </header>
+
+        <main>
+            <div class="semester-selector">
+                <span>Fall 2025</span>
+                <span class="arrow">▼</span>
+            </div>
+
+            <section class="carts-module">
+                <h2>Carts</h2>
+                <div class="carts-container">
+                    <div class="carts-item">Course Search</div>
+                    <a href="primary_cart_details.html" class="cart-link">
+                        <div class="carts-item with-arrows" style="margin-bottom: 0;">
+                            <div class="text-part">Primary cart</div>
+                            <div class="arrow-part">
+                                <span>^</span>
+                                <span>v</span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="carts-item with-arrows">
+                        <div class="text-part">Primary Plan</div>
+                        <div class="arrow-part">
+                            <span>^</span>
+                            <span>v</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="enrolled-courses">
+                <h2>Enrolled Courses</h2>
+                <div class="enrolled-container">
+                    <ul class="course-list">
+                        <li class="course-item">
+                            <span class="course-name">CIS-5120 Introduction to HCI</span>
+                            <input type="checkbox" class="course-checkbox" checked>
+                        </li>
+                        <li class="course-item">
+                            <span class="course-name">CIS-5210 Artificial Intelligence</span>
+                            <input type="checkbox" class="course-checkbox">
+                        </li>
+                        <li class="course-item">
+                            <span class="course-name">CIS-5960 Algorithm And Computation</span>
+                            <input type="checkbox" class="course-checkbox">
+                        </li>
+                    </ul>
+                    <div class="action-buttons">
+                        <button class="action-btn">Edit</button>
+                        <button class="action-btn">Edit/Swap</button>
+                        <button class="action-btn">Drop</button>
+                        <button class="action-btn">Swap</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="suggestions-module">
+                <h2>SUGGESTIONS</h2>
+                <button class="suggestion-btn">EXPLORE PROGRAMS</button>
+                <button class="suggestion-btn">DEGREE & ADVISING</button>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
